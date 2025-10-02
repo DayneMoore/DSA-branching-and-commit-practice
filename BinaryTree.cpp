@@ -40,13 +40,13 @@ int main() {
     inorder(root);
     cout << "\n";
 
-    cout << "Pre-order:  ";
+    /*cout << "Pre-order:  ";
     preorder(root);
     cout << "\n";
 
     cout << "Post-order: ";
     postorder(root);
-    cout << "\n";
+    cout << "\n";*/
 
     cout << "Level-order: ";
     levelorder(root);
