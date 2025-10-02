@@ -22,7 +22,6 @@ void levelorder(BinaryTreeNode* root);
 void freeTree(BinaryTreeNode* root);
 
 int main() {
-	int main() {
     // Build demo tree:
     //         A
     //       /   \
